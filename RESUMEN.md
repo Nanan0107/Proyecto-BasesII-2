@@ -1,7 +1,7 @@
 # Resumen del trabajo — Etapa 1 (Spark) e integración con la Etapa 2
 
-Estado al 25/11/2026. **Nada está en commit ni subido a GitHub**: todo queda en la copia local para que lo revisen
-con `git status` / `git diff`.
+Estado al 02/12/2026. La Etapa 1 y la integración ya están en GitHub (PR #6, fusionado en `main`). Las capturas
+nuevas y el PDF actualizado están **solo en la copia local** (rama `rama-jafeth`, sin commit).
 
 ## 1. Estado general
 
@@ -12,9 +12,10 @@ con `git status` / `git diff`.
 | Solr con los datos reales | ✅ Indexados (≈3 min) |
 | Etapa 2 — 13 consultas (trabajo de Fabián) | ✅ Integradas y probadas con los datos reales |
 | Pruebas automáticas del backend | ✅ 22 de 22 pasan con los datos reales |
-| Documentación de la aplicación (LaTeX/PDF) | ✅ Cifras de los datos reales + recomendaciones · ⚠️ faltan capturas nuevas |
-| Autoevaluación contra la rúbrica | ≈51,5 / 53 hoy (ver §8); 53 / 53 con las capturas y la entrega |
-| Entrega (.zip, commit, defensa) | ⏳ Pendiente (ver §6) |
+| Documentación de la aplicación (LaTeX/PDF) | ✅ Cifras de los datos reales, recomendaciones y capturas nuevas |
+| Autoevaluación contra la rúbrica | 53 / 53 en la columna de puntos (ver §8) |
+| Entrega (.zip) | ✅ `~/Proyectos/Proyecto2_BDII_Aguero_Perez.zip` (fuera del repositorio) |
+| Defensa | ⏳ Pendiente |
 
 ## 2. Etapa 1 — ETL con Apache Spark
 
@@ -96,7 +97,7 @@ frontend compila sin errores.
 - `docs/latex/aplicacion.tex` y `.pdf`: cifras de los datos reales, indexación desde el ETL y notas sobre especies
 - `.gitignore`: ignora `datos/crudos/` (≈2,4 GB) y `datos/trabajo/` (Parquet intermedios)
 
-## 6. Pendiente (lo tienen que hacer ustedes)
+## 6. Pendiente
 
 1. **Revisar y aprobar** las decisiones que tomé sin consulta previa:
    - Umbral de Isolation Forest en el percentil 95. Con el umbral teórico marcaba el 25,8 %.
@@ -104,12 +105,10 @@ frontend compila sin errores.
    - `area_conservacion` en siglas (ACG, ACOSA…).
    - `especie` solo con nombres binomiales válidos (sin morfoespecies).
    - La distancia al borde y las banderas de anomalía quedan solo en el notebook (no van a Solr).
-2. **Volver a tomar las 6 capturas** de `docs/img/`, que muestran los datos de muestra: consultas 2 (formulario y
-   panel de Solr), 8, 9, 11 y 13. Con la aplicación levantada, ejecutar cada consulta con sus valores por defecto,
-   capturar con el mismo nombre de archivo y recompilar con `cd docs/latex && latexmk -pdf aplicacion.tex`.
-3. **Commit y push** cuando lo hayan revisado (los temporales de LaTeX ya están ignorados).
-4. **El .zip de entrega:** notebook ejecutado + URL del repositorio + datos limpios.
-5. **Preparar la defensa** (50 % de cada rubro): poder explicar el ETL, el join espacial y cada consulta.
+2. **Commit y push de las capturas nuevas** (rama `rama-jafeth`): `git add docs/ && git commit -m "Capturas con datos reales" && git push`, y fusionar el PR.
+3. **Entregar el .zip** `~/Proyectos/Proyecto2_BDII_Aguero_Perez.zip`. Contiene el notebook ejecutado, los datos
+   limpios, el PDF de la documentación y un `LEEME.txt` con el URL del repositorio.
+4. **Preparar la defensa** (50 % de cada rubro): poder explicar el ETL, el join espacial y cada consulta.
 
 ## 7. Cómo reproducir todo
 
@@ -149,6 +148,6 @@ Se revisó todo el proyecto como lo haría la profesora. La primera revisión di
 | Etapa 1 (6 rubros) | 22 | 22 |
 | Etapa 2 (6 rubros) | 22 | 22 |
 | Documentación del ETL | 3 | 3 |
-| Documentación de la aplicación | 3 | 2,5 (las capturas muestran datos sintéticos) |
-| Organización y entrega | 3 | 2 (falta el push y el .zip) |
-| **Total** | **53** | **≈51,5** |
+| Documentación de la aplicación | 3 | 3 (capturas actualizadas el 02/12) |
+| Organización y entrega | 3 | 3 (repositorio en GitHub y .zip listo) |
+| **Total** | **53** | **53** |
