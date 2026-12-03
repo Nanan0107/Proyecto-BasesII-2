@@ -564,7 +564,7 @@ facet.field=orden                 ← solo en el modo «Polígono + facets»
     \begin{itemize}
       \item borra los puntos anteriores y dibuja \textbf{solo los documentos que devolvió
             Solr};
-      \item muestra el total \cod{numFound} («98\,138 registros dentro del polígono»),
+      \item muestra el total \cod{numFound} («98\,147 registros dentro del polígono»),
             aunque se dibuje una cantidad menor de puntos;
       \item en el modo con facets, muestra debajo el gráfico de distribución por el campo
             elegido.
@@ -654,8 +654,8 @@ a Solr.
 \midrule
 Ejecutar las consultas 1--10 con los valores por defecto & Los totales coinciden con los de la sección 4; los gráficos se dibujan sin errores en la consola \\
 Abrir directamente en Solr la URL del panel «Consulta enviada a Solr» (consulta 2) & Mismo \cod{numFound} (280\,284) \\
-Dibujar un polígono cóncavo de 5 vértices sobre el Valle Central (modo polígono + facets) & 98\,138 registros, solo se dibujan puntos interiores (2\,000 como máximo), gráfico por orden \\
-Proximidad en San José (9,93; $-84{,}08$), radio de 15~km & 27\,720 registros dentro del círculo, tabla con los más cercanos \\
+Dibujar un polígono cóncavo de 5 vértices sobre el Valle Central (modo polígono + facets) & 98\,147 registros, solo se dibujan puntos interiores (2\,000 como máximo), gráfico por orden \\
+Clic sobre San José (centro 9,9328; $-84{,}0839$), radio de 15~km & 80\,023 registros dentro del círculo, tabla con los más cercanos. Con el centro exacto (9,93; $-84{,}08$) son 27\,720: al mover el centro 400~m entra el sitio de muestreo intensivo de Zurquí de Moravia (52\,305 registros), que está justo en el borde del círculo \\
 Polígono con lados cruzados (forma de 8) & Solr lo repara (\cod{repairBuffer0}) y responde (2\,618 registros); no hay error \\
 Detener y volver a levantar el contenedor de Solr & El índice conserva los 3\,276\,325 documentos \\
 Ventanas de 1\,009~px y de 375~px (celular) & Sin desplazamiento horizontal de la página: las tablas anchas se desplazan dentro de su recuadro \\
